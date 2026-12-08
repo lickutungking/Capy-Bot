@@ -1,0 +1,13 @@
+{
+  "name": "Capy-Bot",
+  "version": "1.0.0",
+  "description": "Me cutie pie youtube bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "groq-sdk": "^0.9.0"
+  }
+}
