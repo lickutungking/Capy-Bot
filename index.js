@@ -100,4 +100,4 @@ client.on("messageCreate", async (message) => {
   }
 });
 
-client.login(process.env.MTU3OTY4Mjc0NDI2NTQ4MjM3NA.GWdNQz.wyuc_ducE9SQnN-rDGhQ0YmdNZ8P-QTER0X1qk);
+client.login(process.env.MTU3OTY4Mjc0NDI2NTQ4MjM3NA.G60YvG.KB8JBKPCd-NWDE9hK7NUQzaFoxuRrr_s_iNOYg);
